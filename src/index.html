@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handlebars & Parcel</title>
+</head>
+<body>
+    <h1>Управление списком продуктов</h1>
+
+    <form id="product-form">
+        <input type="text" id="name" placeholder="Название" required />
+        <input type="number" id="price" placeholder="Цена" required />
+        <input type="text" id="description" placeholder="Описание" required />
+        <button type="submit">Добавить продукт</button>
+    </form>
+
+    <ul id="product-list"></ul>
+
+    <script type="module" src="./index.js"></script>
+</body>
+</html>
